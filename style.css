@@ -1,0 +1,183 @@
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #eeeef3;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 390px;
+    min-height: 700px;
+
+    background: white;
+
+    padding: 35px 20px 20px;
+
+    border-radius: 5px;
+}
+
+h2 {
+    font-size: 21px;
+    color: #33333d;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #aaaab2;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+.time-picker {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 12px;
+
+    background: #f4f3f8;
+
+    border-radius: 18px;
+
+    padding: 18px 10px;
+
+    margin-top: 20px;
+}
+
+.time-picker select {
+    width: 65px;
+    height: 110px;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    text-align: center;
+
+    font-size: 19px;
+    color: #45454f;
+
+    cursor: pointer;
+}
+
+.time-picker select:focus {
+    color: #7777e9;
+}
+
+
+
+.day-heading {
+    margin-top: 30px;
+}
+
+.days {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 25px;
+
+    gap: 5px;
+}
+
+.day {
+    width: 35px;
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid #dddde3;
+
+    background: white;
+
+    color: #aaaab2;
+
+    cursor: pointer;
+
+    font-size: 12px;
+}
+
+.day.active {
+    background: #373743;
+    color: white;
+
+    border-color: #373743;
+}
+
+
+
+.save-btn {
+    width: 100%;
+
+    margin-top: 35px;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #9295f5;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 13px;
+}
+
+.save-btn:hover {
+    background: #777be8;
+}
+
+
+
+.no-thanks {
+    display: block;
+
+    margin: 15px auto;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    color: #33333d;
+}
+
+
+
+.result {
+    margin-top: 20px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    background: #f4f3f8;
+
+    color: #444;
+
+    font-size: 13px;
+
+    display: none;
+
+    line-height: 1.8;
+
+
+    
+}
